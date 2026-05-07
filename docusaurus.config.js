@@ -48,21 +48,28 @@ const config = {
     ],
   ],
 
+  themes: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        language: ['en', 'ja'],
+        indexDocs: true,
+        indexBlog: false,
+        indexPages: true,
+        docsRouteBasePath: ['ec-designer'],
+        docsDir: ['docs/ec-designer'],
+        docsPluginIdForPreferredVersion: 'ec-designer',
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',
       {
         docs: false,
-        blog: {
-          showReadingTime: true,
-          feedOptions: {
-            type: ['rss', 'atom'],
-            xslt: true,
-          },
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-        },
+        blog: false,
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
@@ -83,6 +90,21 @@ const config = {
         src: 'img/ezycreatelogo.png',
       },
       items: [
+        {
+          label: 'Guides',
+          to: '/ec-designer/get-started/overview/',
+          position: 'left',
+        },
+        {
+          label: 'Support',
+          href: 'mailto:support@ezycreate.com',
+          position: 'right',
+        },
+        {
+          label: 'Main Site',
+          href: 'https://www.ezycreate.com/',
+          position: 'right',
+        },
         {
           type: 'localeDropdown',
           position: 'right',

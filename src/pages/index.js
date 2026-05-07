@@ -114,14 +114,14 @@ export default function Home() {
       description="Guides for creating products, building templates, connecting stores, and getting support.">
       <header className={styles.heroBanner}>
         <div className="container">
-          <p className={styles.eyebrow}>Ezycreate Resources</p>
+          <p className={styles.eyebrow}>Ezycreate Help Center</p>
           <h1 className={styles.heroTitle}>Help Center</h1>
           <p className={styles.heroSubtitle}>
             Find guides for Photobook Designer, Print Designer, Calendar Designer,
             Custom Product Designer, templates, store connections,
             publishing products, and getting support.
           </p>
-          <div className={styles.supportPanel}>
+          <div id="support" className={styles.supportPanel}>
             <div>
               <strong>Need help?</strong>
               <span>Email support or submit a request and we will help you find the right path.</span>
