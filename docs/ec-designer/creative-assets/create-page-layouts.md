@@ -1,218 +1,129 @@
 ---
 title: Create Page Layouts
 ---
-# **How to Create a Page Layout**
 
-## **Glossary**
+# Create Page Layouts
 
-* **Page Layout**
-   It is a set of photo holders to be applied on the designer to fasten the process of designing.
-* **Photo Holder**
-   A photo-holder is an empty object to be laid out on the designer to add an image into it.
-* **Tags**
-   Hashtags are used to filter specific layouts.
-* **Groups**
-   A way of organizing and categorizing templates to facilitate easier management and access, especially when dealing with a large number of templates.
-* **Template**
-   It is a set of ready designs consisting of photo holders, text field, cliparts, backgrounds etc. to facilitate users to use ready-made designs for designing purpose.
-* **Template Creator**
-   Is the designer where the ready design templates are created.
-* **Layout Dashboard**
-   Layout dashboard is where the created layouts are displayed and user can edit/publish/delete any of the created layouts. It is generally used to publish the created layout which will appear in the layout tab in the designer.
-* **Layout Tab**
-   Is the section given in the designer where all the published layouts are grouped for the user to use.
+Create page layouts when you want customers to quickly apply reusable photo and text arrangements while designing.
 
-## **Steps to Create a Page Layout**
+For photobooks, page layouts are useful for common page structures such as one large photo, two-photo spreads, collage pages, caption pages, or mixed photo and text pages.
 
-### **Step 1**
+## When To Create A Page Layout
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY1.png)
+Create page layouts when:
 
-Open: Stagging Link[
-](https://stagingadmin.ezycreate.com) Use test credentials to Login.
+- Customers need layout choices inside the designer.
+- You want to reuse the same photo holder arrangement across many templates.
+- You want to speed up photobook page design.
+- You want to group layouts by photo count or style.
 
-### **Step 2**
+You can skip this step if the template already contains all required page designs and customers do not need to switch layouts while editing.
 
-From the dashboard click on:
- **Creative assets > Templates**
- It will display the list of templates.
+## Template Vs Page Layout
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY2.png)
+A **template** is a complete prepared design. It can include pages, backgrounds, photo holders, text fields, clipart, and other editable objects.
 
-### **Step 3**
+A **page layout** is a reusable arrangement of photo holders and text fields. It is applied inside the designer to help customers change the structure of a page.
 
-Click on the **“Create new group”** button.
+Use templates for the full starting design. Use page layouts for reusable page arrangements.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY3.png)
+## Before You Start
 
-### **Step 4**
+Prepare:
 
-A form will be displayed. Enter the details:
+- A clear layout name.
+- Tags for filtering and search.
+- The number of photo holders needed.
+- Any text fields needed on the page.
+- A thumbnail image, if you want the layout to be easier to recognize.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY4.png)
+## Create A Page Layout
 
-* **Group name** – Enter the Group name, this template name will be displayed in the ezydesigner.
-* **Products** – Select a product from the product dropdown list
-* **Occasions** – Select an occasion from the occasion dropdown list
-* **Tags** – Add the #tags
-* **Create** – Click on the create button to open the template in a new tab.
+1. Log in to EzyAdmin.
+2. Open **Creative Assets > Templates**.
+3. Open an existing template or create a temporary template for layout creation.
+4. Add the photo holders and text fields you want in the layout.
+5. Position and resize the objects.
+6. Click **Save**.
+7. Select **Save Layout**.
+8. Enter the layout name and tags.
+9. Click **Save**.
 
-### **Step 5**
+The saved layout appears in the Page Layout tab.
 
-Click on **Create** to create the template.
+## What Gets Saved
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY5.png)
+A page layout saves:
 
- The template is created and the **Template Creator** will open in a new tab.
+- Photo holder positions.
+- Photo holder sizes.
+- Text field positions.
+- Text field sizes.
 
-### **Step 6**
+A page layout does not save a full template design. Backgrounds, clipart, and full-page artwork should be handled in templates or creative asset setup.
 
-To create a page layout design:
+## Layout Groups
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY6.png)
+Layouts are grouped by the number of photo holders.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY7.png)
+For example, a layout with one photo holder appears in the one-photo layout group. A layout with four photo holders appears in the four-photo layout group. The **All** group shows every saved layout.
 
-* Add a photo holder/holders as desired to the designer
-* Add single/multiple text fields to the designer as desired
+## Update A Page Layout
 
-**Note:** A page layout saves only the **photo holders** and the **text field objects**.
+To update an existing layout:
 
-### **Step 7**
+1. Open the layout in Template Creator.
+2. Adjust the photo holders or text fields.
+3. Click **Save**.
+4. Select **Update Layout**.
+5. Confirm the layout name and tags.
+6. Click **Update**.
 
-Once the page layout design is ready, click on the **Save** button.
+The existing layout is replaced with the updated version.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY8.png)
+## Publish A Page Layout
 
- Select and click on the **“Save Layout”** option.
+Saved layouts are unpublished by default.
 
-### **Step 8**
+To publish a layout:
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY9.png)
+1. Open **Creative Assets > Layouts**.
+2. Find the layout.
+3. Open the options menu.
+4. Click **Publish**.
 
-Enter:
+After publishing, the layout is available in the designer Page Layout tab.
 
-* **Name** – Enter a name for the layout. This layout name will be displayed in the ezydesigner under the page layout tab.
-* **Tags** – Add the #tags
+## Edit Layout Details
 
-Click on **Save** to save the page layout.
+From **Creative Assets > Layouts**, you can:
 
-### **Step 9**
+- Edit the layout name.
+- Edit tags.
+- Upload or replace the thumbnail image.
+- Publish or unpublish the layout.
+- Delete the layout.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY10.png)
+Use square JPG thumbnails when possible so layouts are easy to scan in the designer.
 
-The saved layout will be displayed under the **Page Layout** tab with its respective name.
+## Delete A Page Layout
 
-**Note:**
- As per the number of holders on the page, the layout folders will be created under the Page Layout tab.
- i.e. if one photo holder layout is saved, “1” folder will be created and so on.
- The **“All”** folder will display all saved layouts.
+To delete a layout:
 
-### **Step 10**
+1. Open **Creative Assets > Layouts**.
+2. Find the layout.
+3. Open the options menu.
+4. Click **Delete**.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY11.png)
+Deleting a layout removes it from the admin dashboard and from the customer designer.
 
-Users can also update an existing layout design:
+## What To Do Next
 
-* Edit the design
-* Save it using the **“Update Layout”** option
-* Enter the layout name/tab and click on the **Update** button
+After creating page layouts:
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY12.png)
+1. [Create a Product](/ec-designer/product-setup/create-a-product).
+2. [Publish / Download a Product](/ec-designer/publish-update-connect/publish-download-product).
 
-The existing layout design will be updated, replacing the selected design.
+## Need Help?
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY13.png)
-
-### **Step 11**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY14.png)
-
-To search a saved layout:
-
-* Click on the **Page Layout filter** option
-* Enter the layout name or tag used while saving the layout
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY15.png)
-
-The layout tab will display the filtered results.
-
-### **Step 12**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY16.png)
-
-To apply a layout:
-
-* Click on a layout from the **Page Layout** tab
-* The layout will be applied to the designer
-
-## **Manage Layouts from Layout Dashboard**
-
-### **Step 13**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY17.png)
-
-Once a layout is created in Template Creator:
-
-* Go to the **“Layouts”** dashboard under **Creative Assets**
-* The Layout Dashboard will display the created layouts
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY18.png)
-
-Under Layouts tab, users can:
-
-* **Edit** layout details
-* **Upload** a thumbnail image for a layout
-* **Publish** a layout
-* **Delete** a layout
-
-### **Step 14**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY19.png)
-
-To **edit** layout details:
-
-* Click on the **Edit** button beside each layout
-
-**Note:** A created layout will have default status as **“Unpublished”**
-
-You can:
-
-* Edit the layout name
-* Edit Tags
-* Upload a custom **thumbnail image** (.jpg format, square orientation recommended)
-* Click **Save**
-
-### **Step 15**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY20.png)
-
-To **publish** a layout:
-
-* Click on the **Options** button
-* Select and click on the **“Publish”** button
-
-The layout status will be updated to **“Published”**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY21.png)
-
-### **Step 16**
-
-The published layout will now be visible under the **Page Layout** tab in the ezydesigner for end users.
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY22.png)
-
-### **Step 17**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCAPLAY23.png)
-
-To **delete** a layout:
-
-* Click on the **Options** button
-* Select and click on the **“Delete”** button
-
-The layout will be deleted from both the **Template Creator** and the **end-user designer**.
-
-## **Need Help?**
-
-If you're stuck, don’t worry — just email us at [support@ezycreate.com](mailto:support@ezycreate.com)
+If you are unsure whether your photobook needs page layouts, contact [support@ezycreate.com](mailto:support@ezycreate.com).

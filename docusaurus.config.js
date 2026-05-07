@@ -3,7 +3,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Ezycreate Resources',
+  title: 'Ezycreate Help Center',
   tagline: 'Tools and Docs to Power Your Integration',
   favicon: 'img/favicon.ico',
 
@@ -11,11 +11,11 @@ const config = {
     v4: true,
   },
 
-  url: 'https://resources.ezycreate.com',
+  url: 'https://help.ezycreate.com',
   baseUrl: '/',
 
-  organizationName: 'facebook',
-  projectName: 'docusaurus',
+  organizationName: 'ezycreate',
+  projectName: 'resources',
 
   onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
@@ -40,55 +40,10 @@ const config = {
     [
       '@docusaurus/plugin-content-docs',
       {
-        id: 'products',
-        path: 'docs/products',
-        routeBasePath: 'products',
-        sidebarPath: require.resolve('./sidebars-products.js'),
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
         id: 'ec-designer',
         path: 'docs/ec-designer',
         routeBasePath: 'ec-designer',
         sidebarPath: require.resolve('./sidebars-ec-designer.js'),
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'ec-store',
-        path: 'docs/ec-store',
-        routeBasePath: 'ec-store',
-        sidebarPath: require.resolve('./sidebars-ec-store.js'),
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'ec-dropship',
-        path: 'docs/ec-dropship',
-        routeBasePath: 'ec-dropship',
-        sidebarPath: require.resolve('./sidebars-ec-dropship.js'),
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'ec-factory',
-        path: 'docs/ec-factory',
-        routeBasePath: 'ec-factory',
-        sidebarPath: require.resolve('./sidebars-ec-factory.js'),
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'ec-crm',
-        path: 'docs/ec-crm',
-        routeBasePath: 'ec-crm',
-        sidebarPath: require.resolve('./sidebars-ec-crm.js'),
       },
     ],
   ],
@@ -97,21 +52,13 @@ const config = {
     [
       'classic',
       {
-        docs: {
-          path: 'docs/tutorial-basics',
-          routeBasePath: 'docs',
-          sidebarPath: require.resolve('./sidebars-tutorial.js'),
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-        },
+        docs: false,
         blog: {
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
           onUntruncatedBlogPosts: 'warn',
@@ -125,14 +72,17 @@ const config = {
 
   themeConfig: {
     image: 'img/docusaurus-social-card.jpg',
+    colorMode: {
+      defaultMode: 'light',
+      disableSwitch: true,
+      respectPrefersColorScheme: false,
+    },
     navbar: {
-      title: 'Resources',
       logo: {
-        alt: 'My Site Logo',
+        alt: 'Ezycreate',
         src: 'img/ezycreatelogo.png',
       },
       items: [
-        { to: '/ec-designer/get-started/overview', label: 'EC Designer', position: 'left' },
         {
           type: 'localeDropdown',
           position: 'right',
@@ -141,48 +91,8 @@ const config = {
     },
     footer: {
       style: 'dark',
-      links: [
-        {
-          title: 'Docs',
-          items: [
-            {
-              label: 'Tutorial',
-              to: '/docs/intro',
-            },
-          ],
-        },
-        {
-          title: 'Community',
-          items: [
-            {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-            },
-            {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
-            },
-            {
-              label: 'X',
-              href: 'https://x.com/docusaurus',
-            },
-          ],
-        },
-        {
-          title: 'More',
-          items: [
-            {
-              label: 'Blog',
-              to: '/blog',
-            },
-            {
-              label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
-            },
-          ],
-        },
-      ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ezycreate 2025`,
+      links: [],
+      copyright: `Copyright © ${new Date().getFullYear()} ezycreate.com`,
     },
     prism: {
       theme: prismThemes.github,

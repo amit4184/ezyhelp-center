@@ -10,7 +10,7 @@ Please review the following points to ensure a smooth and efficient product setu
 **Mask Images**
 
 create masks For T-Shirt products:
-[View Mask Guidelines](https://resources.ezycreate.com/ec-designer/create-a-product-blank/mask-img-generation)[](https://resources.ezycreate.com/ec-designer/create-a-product-blank/mask-img-generation)
+[View Mask Guidelines](/ec-designer/creative-assets/mask-img-generation)
 
 **Note :** 
 
@@ -24,12 +24,12 @@ create masks For T-Shirt products:
 **Occasions**
 
 If your required **occasion** isn’t listed, add it here:
-[Add Occasion](https://resources.ezycreate.com/ec-designer/advanced-setup/add-occasions)
+[Add Occasion](/ec-designer/advanced-setup/add-occasions)
 
 **Subcategories**
 
 For custom **subcategories**, use this link:
- [Manage Subcategories](https://resources.ezycreate.com/ec-designer/advanced-setup/define-product-categories)
+ [Manage Subcategories](/ec-designer/advanced-setup/define-product-categories)
 
 **Review Steps**
 

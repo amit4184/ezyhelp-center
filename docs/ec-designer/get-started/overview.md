@@ -1,94 +1,105 @@
 ---
 title: Overview
 ---
-## **EC Designer Overview**
 
-Welcome to the EC Designer – a powerful tool within EzyDesigner SaaS that empowers businesses to create, customize, and sell personalized products effortlessly. This section provides a high-level overview of what EC Designer is, who it's for, and how you can start using it to scale your personalization and print-on-demand workflows.
+# Ezycreate Help Center Overview
 
-## **What is EC Designer?**
+Ezycreate helps print, photo, gifting, and commerce teams create personalized products, prepare reusable templates, publish products to stores, and process customer orders.
 
-**EC Designer** is a visual product customization engine that allows businesses, creators, and developers to offer personalized products online. Whether you're selling photobooks, calendars, merch, or printables, EC Designer helps you:
+Use this Help Center when you need to set up a product, build template assets, configure product options, connect a store, or request developer access.
 
-* Upload and configure product blanks
-* Design reusable templates
-* Allow users to customize through intuitive tools
-* Connect with online stores and ordering systems
+## Product Suite
 
-**Key Use Cases:**
+Ezycreate has four product designers. Each one supports a different type of customizable product.
 
-* Web2Print personalization
-* Photobook creation platforms
-* Merch and gifting customizers
-* Print-on-demand e-commerce stores
+| Product designer | Use it for |
+| --- | --- |
+| Photobook Designer | Multi-page photobooks, albums, and photo books with reusable layouts. |
+| Print Designer | Prints, posters, cards, single-page photo products, and other web-to-print items. |
+| Calendar Designer | Monthly and yearly calendars with reusable calendar templates. |
+| Custom Product Designer | Decor, gifts, apparel, DTF, mugs, merchandise, and other custom product use cases. |
 
-## **Key Benefits**
+DTF and apparel are use cases of Custom Product Designer. They are not separate products.
 
-**Feature**
+## How Setup Works
 
-**Description**
+Most product setup follows the same basic path:
 
-**Drag-and-Drop Editor -** No-code design interface for end users
+1. Choose an existing product blank.
+2. Create templates and supporting assets.
+3. Create a sellable product from the blank and templates.
+4. Add product details, variants, pricing, and images.
+5. Publish or connect the product to a store.
+6. Test the customer design and order flow.
 
-**Modular Product Designers -** Choose from Photobook, Print, Calendar, more
+You do not need every setup option for every product. Simple products may only need a blank, a template, and publishing. More complex products may also need masks, attributes, categories, occasions, or 3D preview settings. Creating new blanks is an advanced admin task.
 
-**eCommerce Integration -** Connect with your webstore 
+## Main Areas
 
-**Template System -** Pre-design layouts for quick user customization
+### Product Designers
 
-**SDK & Plugins -** Extend the tool via SDK, WordPress plugin, and APIs
+Start here when you know what kind of product you are building:
 
-**Analytics Dashboard -** Track user activity, product performance, and orders
+- [Photobook Designer](/ec-designer/photobook-designer/overview)
+- [Print Designer](/ec-designer/print-designer/choose-a-blank)
+- [Calendar Designer](/ec-designer/calendar-designer/choose-a-blank)
+- [Custom Product Designer](/ec-designer/custom-product-designer/choose-a-blank)
 
-## **Who Should Use EC Designer?**
+### Product Workflows
 
-This platform is built for:
+Use these guides when you are creating or publishing a sellable product:
 
-* **eCommerce Businesses** offering custom products
-* **Design Teams** who want control over templates and branding
-* **Developers** integrating personalization into their platforms
-* **Corporate Clients** setting up internal design + print portals
-* **Studios & Photographers** selling albums or prints
+- [Create a Product](/ec-designer/product-setup/create-a-product)
+- [Create a Ready Product](/ec-designer/product-setup/ready-product-flow)
+- [Publish / Download a Product](/ec-designer/publish-update-connect/publish-download-product)
+- [Update Product Status](/ec-designer/publish-update-connect/update-product-status)
 
-## **How Does It Work?**
+### Templates & Assets
 
-Step 1 - Register Account →Step 2. Choose Product Type → Step 3. Create Product Blank → Step 4. Design Templates → Step 5. Publish & Connect Store → Step 6. Accept Orders → Step 7. Track via Dashboard
+Use these guides when you are preparing reusable design assets:
 
-## **EC Designer Modules**
+- [Create Page Layouts](/ec-designer/creative-assets/create-page-layouts)
+- [Customize Backgrounds](/ec-designer/creative-assets/customize-backgrounds)
+- [Clipart Management](/ec-designer/creative-assets/clipart-management)
+- [Mask Image Generation](/ec-designer/creative-assets/mask-img-generation)
 
-Each module within EC Designer serves a specific type of product:
+### Product Configuration
 
-* **Photobook Designer** – Multi-page album layout & personalization
-* **Print Designer** – Single-page prints, posters, and merchandise
-* **Calendar Designer** – Monthly and yearly calendar customization
-* **Custom Product Designer** – Tailored to objects like mugs, T-shirts
-* **Webstore Setup** – Integrate with your frontend or third-party stores
+Use these guides when a product needs additional setup:
 
-## **Core Concepts to Know**
+- [Product Attributes](/ec-designer/advanced-setup/set-product-attributes)
+- [Product Categories](/ec-designer/advanced-setup/define-product-categories)
+- [Occasions](/ec-designer/advanced-setup/add-occasions)
+- [3D Preview](/ec-designer/advanced-setup/3d-preview)
+- [UI Skinning](/ec-designer/advanced-setup/ui-skinning)
 
-**Concept**
+### Publishing & Store Connections
 
-**Description**
+Use these guides when you want products or templates to appear in a connected store:
 
-**Product Blank -** A base product layout with dimensions and safe zones
+- [Connect Your Online Store](/ec-designer/publish-update-connect/connect-your-online-store)
+- [WordPress Plugin Setup](/ec-designer/plugins-integrations/wordpress-plugin-setup)
+- [Shopify App](/ec-designer/plugins-integrations/shopify-app)
 
-**Mask Image -** PNG used to define print-safe areas, cutouts, or shaped regions
+### Developer Access
 
-**Template -** A pre-designed layout that users can customize
+Use the developer section when you need API credentials, SDK access, Shopify app access, or custom integration support:
 
-**Ready Flow vs Custom Flow -** Ready: templated shopping. Custom: full personalization
+- [Request API / SDK Access](https://www.ezycreate.com/developers/)
 
-**Library -** A collection of backgrounds, layouts, and design assets
+## Before You Start
 
-**Page Layouts -** Reusable page structures for multi-page products like photobooks
+For most guides, you should have:
 
-## **Getting Support**
+- Access to EzyAdmin.
+- Permission to create products, templates, or store connections.
+- Product specifications such as size, orientation, surfaces, materials, and pricing.
+- Any required images, masks, mockups, templates, or design assets.
 
-Need help while getting started? Connect - support@ezycreate.com
+## Getting Support
 
-### **What's Next?**
+If you are unsure which guide to use, contact [support@ezycreate.com](mailto:support@ezycreate.com).
 
-Once you’re familiar with the overview, we recommend you move on to:
+## Next Step
 
-* **How to Register** – Create your first account
-* **Product Setup** – Start creating and launching your products
-* **Create Templates** – Build reusable layouts for end-users
+Read [Key Concepts](/ec-designer/get-started/key-concept) before creating your first product. It explains the terms used across the setup guides.

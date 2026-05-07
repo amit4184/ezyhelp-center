@@ -1,6 +1,11 @@
 ---
 title: Set Up a Decor Product Blank
 ---
+
+:::warning Advanced admin setup
+Most users should choose an existing blank instead of creating one. Use this page only when no existing custom product blank matches the product you need, or when support asks you to create or edit a blank.
+:::
+
 # **How to create a Decor Product Blank**
 
 ### **Before You Start: Setup Checklist**
@@ -12,17 +17,17 @@ Please review the following points to ensure a smooth and efficient product setu
 For **simple products** (posters, prints), masks can be created during setup.
 
 For **complex products** (e.g., photobooks, frames), create masks in advance.
-[ View Mask Guidelines](https://resources.ezycreate.com/ec-designer/create-a-product-blank/mask-img-generation)
+[View Mask Guidelines](/ec-designer/creative-assets/mask-img-generation)
 
 **Occasions**
 
 If your required **occasion** isn’t listed, add it here:
-[Add Occasion](https://resources.ezycreate.com/ec-designer/advanced-setup/add-occasions)
+[Add Occasion](/ec-designer/advanced-setup/add-occasions)
 
 **Subcategories**
 
 For custom **subcategories**, use this link:
- [Manage Subcategories](https://resources.ezycreate.com/ec-designer/advanced-setup/define-product-categories)
+ [Manage Subcategories](/ec-designer/advanced-setup/define-product-categories)
 
 **Review Steps**
 
@@ -192,7 +197,7 @@ Click on the next button to continue.
 * under printing components, add substrate, Lamination, binding, cover etc for the product.
 * If there is a new substrate/lamination to be added in the list,then it has to be defined under the admin module under Attributes->laminations.
    
-* [How to Add a Attributes & Attribute Options](https://resources.ezycreate.com/ec-designer/advanced-setup/set-product-attributes)
+* [How to Add a Attributes & Attribute Options](/ec-designer/advanced-setup/set-product-attributes)
 * Under options : select and set an option as per the substrate/lamination etc selected.
    Eg. if ‘artpaper’ substrates is selected then the lamination type ie. ‘matte’/’gloss’ applicable is also to be set.
 

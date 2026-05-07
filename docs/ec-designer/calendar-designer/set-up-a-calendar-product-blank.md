@@ -1,31 +1,36 @@
 ---
 title: Set Up a Calendar Product Blank
 ---
+
+:::warning Advanced admin setup
+Most users should choose an existing blank instead of creating one. Use this page only when no existing calendar blank matches the product you need, or when support asks you to create or edit a blank.
+:::
+
 # **How to Create a Calendar Product Blank**
 
 ### Tutorial Task Flow
 
 This tutorial is organized into sequential tasks, and each task must be completed before proceeding to the next.
 
-### Task 1: [Set Up a Calendar Product Blank](https://resources.ezycreate.com/ec-designer/calendar-designer/set-up-a-calendar-product-blank) (15 Min)
+### Task 1: [Set Up a Calendar Product Blank](/ec-designer/calendar-designer/set-up-a-calendar-product-blank) (15 Min)
 
-### Task 2: [Calendar Designer Template Creator ](https://resources.ezycreate.com/ec-designer/calendar-designer/calendar-designer-template-creator/)(10 Min)
+### Task 2: [Calendar Designer Template Creator ](/ec-designer/calendar-designer/calendar-designer-template-creator/)(10 Min)
 
-### Task 3: [DIY Mask Image Generation ](https://resources.ezycreate.com/ec-designer/creative-assets/mask-img-generation)(Approx. 5 Min)
+### Task 3: [DIY Mask Image Generation ](/ec-designer/creative-assets/mask-img-generation)(Approx. 5 Min)
 
 ### Task 4: Creative Assets (If required)
 
-* [Create Page Layouts](https://resources.ezycreate.com/ec-designer/creative-assets/create-page-layouts)
-* [Customize & Add Backgrounds](https://resources.ezycreate.com/ec-designer/creative-assets/customize-backgrounds)
-* [Clipart Management](https://resources.ezycreate.com/ec-designer/creative-assets/clipart-management)
-* [DIY: Mask Image Generation](https://resources.ezycreate.com/ec-designer/creative-assets/mask-img-generation)
+* [Create Page Layouts](/ec-designer/creative-assets/create-page-layouts)
+* [Customize & Add Backgrounds](/ec-designer/creative-assets/customize-backgrounds)
+* [Clipart Management](/ec-designer/creative-assets/clipart-management)
+* [DIY: Mask Image Generation](/ec-designer/creative-assets/mask-img-generation)
 
 ### Task 5: Advanced Setup (If required)
 
-* [3D Preview](https://resources.ezycreate.com/ec-designer/advanced-setup/3d-preview)
-* [Add Occasions](https://resources.ezycreate.com/ec-designer/advanced-setup/add-occasions)
-* [Define Product Categories](https://resources.ezycreate.com/ec-designer/advanced-setup/define-product-categories)
-* [Set Product Attributes](https://resources.ezycreate.com/ec-designer/advanced-setup/set-product-attributes)
+* [3D Preview](/ec-designer/advanced-setup/3d-preview)
+* [Add Occasions](/ec-designer/advanced-setup/add-occasions)
+* [Define Product Categories](/ec-designer/advanced-setup/define-product-categories)
+* [Set Product Attributes](/ec-designer/advanced-setup/set-product-attributes)
 
 ## **Glossary**
 
@@ -83,7 +88,7 @@ This tutorial is organized into sequential tasks, and each task must be complete
   Same as product code (or different if required)
 * **Category** → Select from dropdown 
 
-  **[How to Add a category & Sub-category](https://resources.ezycreate.com/ec-designer/advanced-setup/define-product-categories)**
+  **[How to Add a category & Sub-category](/ec-designer/advanced-setup/define-product-categories)**
 * **Subcategory** → Select from dropdown
 * **Title** → Enter product title
 * **Description** → ≤ 200 characters (internal use). 
@@ -154,8 +159,8 @@ Click **Next**
 
 * under printing components, add substrate, Lamination, binding, cover etc for the product.
 * If there is a new substrate/lamination to be added in the list,then it has to be defined under the admin module under Attributes->laminations.
-* [How to Add a Attributes & Attribute Options](https://resources.ezycreate.com/ec-designer/advanced-setup/set-product-attributes)
-* [](https://resources.ezycreate.com/ec-designer/advanced-setup/set-product-attributes)Under options : select and set an option as per the substrate/lamination etc selected.
+* [How to Add a Attributes & Attribute Options](/ec-designer/advanced-setup/set-product-attributes)
+* [](/ec-designer/advanced-setup/set-product-attributes)Under options : select and set an option as per the substrate/lamination etc selected.
   Eg. if ‘artpaper’ substrates is selected then the lamination type ie. ‘matte’/’gloss’ applicable is also to be set.
 
 ### **7. Designer Specs**

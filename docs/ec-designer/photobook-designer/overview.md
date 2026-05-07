@@ -1,242 +1,109 @@
 ---
-title: Everything You Need to Know Before Creating Your Photobook
-sidebar_label: Photobook Designer
+title: Photobook Designer
+sidebar_label: Overview
 ---
-import Link from '@docusaurus/Link';
 
-<div style={{
-  textAlign: 'center',
-  padding: '3rem 2rem',
-  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-  borderRadius: '16px',
-  color: 'white',
-  marginBottom: '3rem'
-}}>
+# Photobook Designer
 
-# Everything You Need to Know Before Creating Your Photobook
+Photobook Designer is used to create customizable multi-page photo products such as photobooks, albums, and memory books.
 
-<p style={{fontSize: '1.2rem', opacity: 0.95, margin: '1.5rem 0'}}>
-  Design Without Limits
-</p>
-<Link 
-  to="/ec-designer/photobook-designer/tutorial" 
-  style={{ 
-    display: 'inline-flex', 
-    alignItems: 'center', 
-    justifyContent: 'center', 
-    paddingTop: '0.75rem',
-    paddingBottom: '0.05rem',  // Less bottom padding
-    paddingLeft: '1.2rem',
-    paddingRight: '1.2rem',
-    backgroundColor: 'white', 
-    color: '#667eea',
-    borderRadius: '6px', 
-    textDecoration: 'none', 
-    fontWeight: 600, 
-    fontSize: '0.9rem', 
-    marginTop: '1rem', 
-    boxShadow: '0 2px 10px rgba(0, 0, 0, 0.15)', 
-  }}
->
-  Get Started Now →
-</Link>
-</div>
-<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem'}}>
+Use this section when you need to choose a photobook blank, create reusable photobook templates, prepare layout assets, and publish a photobook product for customers.
 
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
+## When To Use Photobook Designer
 
-### Overview
+Use Photobook Designer for products that need:
 
-Create ready-made, customizable, and branded photobooks with ease
+- Multiple pages.
+- Reusable page layouts.
+- Photo holders and text fields.
+- Cover and inner page configuration.
+- Customer photo upload and personalization.
+- Print-ready output for fulfillment.
 
-**Getting Started / Register**  
-- Sign up, set up your account, and start designing in minutes — no software install needed.
+Examples include photo albums, event books, wedding books, travel books, baby books, school books, and branded memory books.
 
-</div>
+## Recommended Setup Path
 
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
+Follow this order when creating a new photobook product:
 
-### Make a customizable flow
+1. [Choose a Photobook Blank](/ec-designer/photobook-designer/choose-a-blank)
+2. [Create a Photobook Template](/ec-designer/photobook-designer/photobook-designer-template-creator)
+3. [Create Page Layouts](/ec-designer/creative-assets/create-page-layouts)
+4. [Create a Product](/ec-designer/product-setup/create-a-product)
+5. [Publish / Download a Product](/ec-designer/publish-update-connect/publish-download-product)
 
-Want complete freedom? Build your photobook page by page with full creative control for a truly unique design.
+Some products may also need background images, clipart, masks, categories, attributes, occasions, or 3D preview setup.
 
-<Link to="/ec-designer/product-setup/create-a-product" style={{
-  display: 'inline-flex', 
-    alignItems: 'center', 
-    justifyContent: 'center', 
-    paddingTop: '0.75rem',
-    paddingBottom: '0.00rem',  // Less bottom padding
-    paddingLeft: '1.2rem',
-    paddingRight: '1.2rem',
-    backgroundColor: 'white', 
-    color: '#667eea',
-  borderRadius: '8px',
-  textDecoration: 'none',
-  fontWeight: 600,
-  fontSize: '0.95rem',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
-  Get Started Now
-</Link>
+## Before You Start
 
-</div>
+Prepare the following information before choosing a photobook blank:
 
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
+- Photobook size, such as 8x8, 10x10, or 12x12.
+- Orientation, such as portrait, landscape, or square.
+- Minimum and maximum page count.
+- Cover and inner page surface details.
+- Output type, such as JPG or PDF.
+- Safe area, bleed area, and trim area.
+- Binding, paper, lamination, and other production attributes.
+- Product category and subcategory.
+- Any required mask images.
+- Product thumbnail or mockup images.
 
-### Make a Ready Photobook
+If you are not sure what these terms mean, read [Key Concepts](/ec-designer/get-started/key-concept) first.
 
-Need it fast? Use pre-designed templates to create instant photobooks with a professional look.
+## Main Guides
 
-<Link to="/ec-designer/product-setup/ready-product-flow" style={{
-  display: 'inline-flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingTop: '0.75rem',
-    paddingBottom: '0.00rem',  // Less bottom padding
-    paddingLeft: '1.2rem',
-    paddingRight: '1.2rem',
-    backgroundColor: 'white',
-    color: '#667eea',
-  borderRadius: '8px',
-  textDecoration: 'none',
-  fontWeight: 600,
-  fontSize: '0.95rem',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
-  Get started now
-</Link>
+### Choose a Photobook Blank
 
-</div>
+Select the base format for the photobook, including size, orientation, cover type, page structure, and output requirements.
 
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
+[Open guide](/ec-designer/photobook-designer/choose-a-blank)
 
-### Make a Merch Photobook
+### Create a Photobook Template
 
-Perfect for creators, teams, and businesses — add your logo, colors, and branding to create professional photobooks that stand out.
+Build reusable templates with photo holders, text fields, pages, backgrounds, clipart, and other design elements customers can personalize.
 
-<Link to="/ec-designer/product-setup/custom-product-flow" style={{
- display: 'inline-flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingTop: '0.75rem',
-    paddingBottom: '0.00rem',  // Less bottom padding
-    paddingLeft: '1.2rem',
-    paddingRight: '1.2rem',
-    backgroundColor: 'white',
-    color: '#667eea',
-  borderRadius: '8px',
-  textDecoration: 'none',
-  fontWeight: 600,
-  fontSize: '0.95rem',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
-  Get Started Now
-</Link>
+[Open guide](/ec-designer/photobook-designer/photobook-designer-template-creator)
 
-</div>
+### Create Page Layouts
 
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
+Create reusable page structures that customers can apply while designing their photobook.
 
-### Customize the Designer UI
+[Open guide](/ec-designer/creative-assets/create-page-layouts)
 
-Tailor the tool to your brand by adjusting the look, feel, and editing options for a personalized design experience.
+### Create a Product
 
+Turn the photobook blank and templates into a sellable product with variants, product details, pricing, and mockup images.
+
+[Open guide](/ec-designer/product-setup/create-a-product)
+
+### Publish / Download a Product
+
+Publish the product or prepare the output needed for store and fulfillment workflows.
+
+[Open guide](/ec-designer/publish-update-connect/publish-download-product)
+
+## Optional Configuration
+
+Use these guides only when your photobook setup requires them:
+
+- [Customize Backgrounds](/ec-designer/creative-assets/customize-backgrounds)
 - [Clipart Management](/ec-designer/creative-assets/clipart-management)
 - [Mask Image Generation](/ec-designer/creative-assets/mask-img-generation)
-
-</div>
-
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
-
-### Make Page Layouts
-
-Design once, use forever. Create grids, collages, and custom layouts you can save and reuse across multiple projects.
-
-<Link to="/ec-designer/creative-assets/create-page-layouts" style={{
-  display: 'inline-flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingTop: '0.75rem',
-    paddingBottom: '0.00rem',  // Less bottom padding
-    paddingLeft: '1.2rem',
-    paddingRight: '1.2rem',
-    backgroundColor: 'white',
-    color: '#667eea',
-  borderRadius: '8px',
-  textDecoration: 'none',
-  fontWeight: 600,
-  fontSize: '0.95rem',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
-  Get Started Now
-</Link>
-
-</div>
-
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
-
-### Advanced Setup
-
-Quick tools to manage and organize your products
-
+- [Set Up a Photobook Product Blank](/ec-designer/photobook-designer/set-up-a-photobook-product-blank)
+- [Product Attributes](/ec-designer/advanced-setup/set-product-attributes)
+- [Product Categories](/ec-designer/advanced-setup/define-product-categories)
+- [Occasions](/ec-designer/advanced-setup/add-occasions)
 - [3D Preview](/ec-designer/advanced-setup/3d-preview)
-- [How to Add Occasions](/ec-designer/advanced-setup/add-occasions)
-- [Define Product Categories](/ec-designer/advanced-setup/define-product-categories)
-- [Set Product Attributes](/ec-designer/advanced-setup/set-product-attributes)
 
-</div>
+## Related Store Guides
 
-<div style={{
-  background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', 
-  padding: '2rem', 
-  borderRadius: '12px',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)'
-}}>
+Use these guides when you need to make the photobook available in a storefront:
 
-### Dashboards & Analytics
+- [Connect Your Online Store](/ec-designer/publish-update-connect/connect-your-online-store)
+- [WordPress Plugin Setup](/ec-designer/plugins-integrations/wordpress-plugin-setup)
+- [Shopify App](/ec-designer/plugins-integrations/shopify-app)
 
-Track performance and gain insights with key reports.
+## Need Help?
 
-- [Platform Engagement Dashboard](/ec-designer/dashboards-analytics/platform-engagement-dashboard)
-- [Product Conversion Rate](/ec-designer/dashboards-analytics/product-conversion-rate)
-- [Product Orders Dashboard](/ec-designer/dashboards-analytics/product-orders-dashboard)
-- [New Customer Sales Dashboard](/ec-designer/dashboards-analytics/customer-sales-dashboard)
-
-</div>
-
-</div>
+If you are unsure which step applies to your photobook setup, contact [support@ezycreate.com](mailto:support@ezycreate.com).

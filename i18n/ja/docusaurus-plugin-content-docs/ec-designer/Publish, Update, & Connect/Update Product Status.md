@@ -1,3 +1,0 @@
----
-title: Update Product Status
----

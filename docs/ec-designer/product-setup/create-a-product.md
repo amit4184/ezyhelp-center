@@ -1,165 +1,178 @@
 ---
 title: Create a Product
 ---
-## **SOP: Creating a New Product in EzyCreate**
 
-**Overview**
+# Create a Product
 
-This document outlines the steps to create a merchandise product in EzyCreate from start to finish. It includes definitions of key terminologies, preconditions, and a detailed, step-by-step process.
+Create a product when you are ready to turn a blank, template, product details, pricing, variants, and mockups into something that can be published or downloaded.
 
-**Key Terminologies**
+This workflow applies to Photobook Designer, Print Designer, Calendar Designer, and Custom Product Designer products.
 
-**Product Blank:** A foundational base item (e.g., mug, t-shirt) that includes only basic definitions such as dimensions and type. It does not include pricing, eCommerce configurations, templates, or designs.
+## Before You Start
 
-Example: A standard 11oz mug with no associated template or sales info.
+Make sure you have:
 
-**Product:** A market-ready version that includes all attributes necessary for selling, including pricing, eCommerce metadata, and at least one design template.
+- Chosen the correct blank.
+- Created and published any required template.
+- Prepared product name, description, specifications, and tags.
+- Prepared pricing and SKU details.
+- Prepared mockup images or source images for mockup generation.
+- Confirmed the product type you want to create.
 
-**Product Types:**
+Some product types may not require every item above. For example, a ready product may use print-ready files, while a customizable product usually needs a template customers can edit.
 
-**Customizable Product:** End users can personalize this using the design tool (e.g., add images, text).
+## Product Types
 
-**Merchandise Product:** Pre-designed product (e.g., branded merch) that may or may not allow image uploads.
+Choose the product type based on how customers should interact with the product.
 
-**Template:** A design layout applied to a product blank.
+### Customizable Product
 
-**Template Group:** A collection of templates with similar designs, used to organize variants.
+Use a customizable product when customers should personalize the design in the designer.
 
-**Variant**: A version of the product that varies by design, size, color, etc., within the same template group.
+Examples include photobooks, calendars, posters, apparel, decor products, and other products where customers add photos, text, or design changes.
 
-**SKU** (Stock Keeping Unit): A unique identifier for each variant.
+### Ready Product
 
-**Merch Album:** A group of pre-uploaded images used in product customization.
+Use a ready product when the final design is already prepared and customers should not need to customize it.
 
-**Preconditions**
+Examples include fixed artwork, ready-to-sell designs, pre-rendered products, or products prepared from completed order output.
 
-* The user is logged into the EzyAdmin. 
-* The user has appropriate permissions to create/manage products.
-* At least one product blank and one published template must be available.
+## Create A New Product
 
-## **How to Create a Customizable Product**
+1. Log in to EzyAdmin.
+2. Open **Products > My Products**.
+3. Click **Create new product**.
+4. Select the blank.
+5. Choose the product type.
+6. Select the template or required product source.
+7. Add variants, if needed.
+8. Add product details.
+9. Set SKU and pricing.
+10. Upload or generate mockups.
+11. Review the product.
+12. Save the product.
 
-**Step 1: Navigate to Product Creation**
+After saving, the product appears in **My Products**.
 
-![](/img/inmpf17.png)
+## Choose A Blank
 
-* Log in to EzyAdmin.
-* In the left sidebar, go to Products → My Products.
-* Click + Create new product.
+Select the blank that matches the product format.
 
-**Step 2: Select a Product Blank**
+The blank controls the base production setup, such as product size, surfaces, page structure, orientation, and output behavior.
 
-![](/img/inmpf2.png)
+If the correct blank is not available, an admin or support user may need to create one first.
 
-* Under Step 1 - Product Blank, click Select product blank.
-* Choose a base item (e.g., Standard Mug).
-* Preview the selected product blank (name, ID, size, description).
-* Click Next.
+For photobooks, see [Choose a Photobook Blank](/ec-designer/photobook-designer/choose-a-blank).
 
-**Step 3: Choose Product Type**
+## Choose Product Type
 
-![](/img/incpf1.png)
+Select the product type that matches the customer experience.
 
-* In the Product Type tab, select:
-* Customizable product,
-* Click Next.
+- Choose **Customizable Product** when customers will edit the product.
+- Choose **Ready Product** when the product is already prepared and should be sold as-is.
 
-**Step 4: Select Template**
+The later steps may change depending on the product type.
 
-![](/img/inmpf4.png)
+## Select A Template
 
-* Click Select a template.
-* Choose a template design.
-* Note: If your template does not appear, ensure it is published.
+Select the template customers should start from.
 
-![](/img/inmpf2.png)
+If the template does not appear:
 
-* Click Next.
+- Confirm the template has been saved.
+- Confirm the template has been published.
+- Confirm the template belongs to the selected blank or product group.
+- Confirm you are using the correct product type.
 
-**Step 5: Add Product Variants**
+For photobooks, see [Create a Photobook Template](/ec-designer/photobook-designer/photobook-designer-template-creator).
 
-![](/img/inmpf28.png)
+## Add Variants
 
-* In the Product Variants tab:
-* Click + Add variants.
-* Only designs from the same template group can be added.
+Use variants when the same product should be sold with different sizes, designs, colors, or other options.
 
-![](/img/inmpf29.png)
+When adding variants:
 
-* Use the "Set default" option to mark one variant as the default.
+- Use variants from the same compatible template group when required.
+- Make each variant visually or commercially distinct.
+- Set one variant as the default.
+- Remove variants that should not be sold.
 
-![](/img/inmpf18.png)
+Each variant can have its own SKU and price.
 
-* Use the trash icon to remove a variant.
+## Add Product Details
 
-Important:
+Enter the information customers and store systems need.
 
-* All variants must be visually unique.
-* All variants must belong to the same template group.
-* One variant must be marked as default.
-* Click Next.
+Common product details include:
 
-Step 6: Enter Product Details
+- Product language.
+- Product name.
+- Description.
+- Specifications.
+- Tags.
+- Category or collection information.
 
-![](/img/inmpf6.png)
+Keep product names and descriptions customer-facing. Internal production notes should not be placed in public product copy.
 
-* Select the product language (e.g., English).
-* Fill in:
-* Product Name
-* Description 
-* Specifications (materials, dimensions, etc.)
-* Tags (used for filtering and search)
-* Click Next.
+## Set SKU And Pricing
 
-**Step 7: Set Product Prices**
+Review each variant and enter the correct SKU and price.
 
-![](/img/inmpf16.png)
+The SKU is the unique identifier used to track the variant in store, order, and fulfillment workflows.
 
-* All added variants will be shown with editable:
-* SKU
-* Price
-* Click the Edit icon for each to update pricing.
+Before continuing, confirm:
 
-![](/img/inmpf8.png)
+- Every sellable variant has a SKU.
+- Prices are correct.
+- The default variant is correct.
+- Variant names are clear.
 
-* Click Save after updating each entry.
-* Click Next.
+## Upload Or Generate Mockups
 
-**Step 8: Upload Mockup Images**
+Mockups are the product images customers see before ordering.
 
-![](/img/inmpf20.png)
+Depending on the product type, you may be able to:
 
-* Upload visual previews/mockups.
-* Ensure the mockups visually represent the template accurately.
-* Click Next.
+- Upload custom mockup images.
+- Generate mockup images.
+- Select print-ready files or completed output.
+- Review generated previews before saving.
 
-**Step 9: Final Preview and Save**
+Use mockups that clearly represent the product and selected template or design.
 
-![](/img/inmpf11.png)
+## Review And Save
 
-* Review all information:
-* Product details
-* Variants
-* Pricing
-* Albums
-* Mockups
+Before saving, review:
 
-If everything is correct, click Save.
+- Selected blank.
+- Product type.
+- Template.
+- Variants.
+- Product details.
+- SKU and pricing.
+- Mockups or print-ready files.
 
-## **View the SKU id of the created product**
+If everything is correct, click **Save**.
 
-Open the "my products" dashboard.
+## View Product SKUs
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/inhtmcprof_51.png)
+After saving the product:
 
-click on the "Variants" options and it will display the list of SKU ids.
+1. Open **Products > My Products**.
+2. Find the product.
+3. Open **Variants**.
+4. Review the SKU list.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/inhtmcprof_52.png)
+Use this area when you need to confirm SKU IDs for store, order, or fulfillment workflows.
 
+## What To Do Next
 
+After creating the product:
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/inhtmcprof_53.png)
+1. [Connect Your Online Store](/ec-designer/publish-update-connect/connect-your-online-store), if the store is not connected yet.
+2. [Publish / Download a Product](/ec-designer/publish-update-connect/publish-download-product).
+3. [Update Product Status](/ec-designer/publish-update-connect/update-product-status), if you need to change product availability later.
 
+## Need Help?
 
-
-Your product is now ready for publishing and sale on the platform. If you need additional guidance or encounter issues during setup, please contact the support team at **support@ezycreate.com**.
+If you are unsure which product type or variant setup to use, contact [support@ezycreate.com](mailto:support@ezycreate.com).

@@ -1,6 +1,11 @@
 ---
 title: Set Up a Photobook Product Blank
 ---
+
+:::warning Advanced admin setup
+Most users should choose an existing blank instead of creating one. Use this page only when no existing photobook blank matches the product you need, or when support asks you to create or edit a blank.
+:::
+
 ### How to Create a Product Blank
 
 Choose Product Blank (Print yourself or choose a Product Blank)
@@ -9,25 +14,25 @@ Choose Product Blank (Print yourself or choose a Product Blank)
 
 "This tutorial is organized into sequential tasks, and each task must be completed before proceeding to the next."
 
-### Task 1: [Set Up a Photobook Product Blank](https://resources.ezycreate.com/ec-designer/photobook-designer/set-up-a-photobook-product-blank) (15 Min)
+### Task 1: [Set Up a Photobook Product Blank](/ec-designer/photobook-designer/set-up-a-photobook-product-blank) (15 Min)
 
-### Task 2: [Photobook Designer Template Creator ](https://resources.ezycreate.com/ec-designer/photobook-designer/photobook-designer-template-creator/)(10 Min)
+### Task 2: [Photobook Designer Template Creator ](/ec-designer/photobook-designer/photobook-designer-template-creator/)(10 Min)
 
-### Task 3: [DIY Mask Image Generation ](https://resources.ezycreate.com/ec-designer/creative-assets/mask-img-generation)(Approx. 5 Min)
+### Task 3: [DIY Mask Image Generation ](/ec-designer/creative-assets/mask-img-generation)(Approx. 5 Min)
 
 ### Task 4: Creative Assets (If required)
 
-* [Create Page Layouts](https://resources.ezycreate.com/ec-designer/creative-assets/create-page-layouts/)
-* [Customize & Add Backgrounds](https://resources.ezycreate.com/ec-designer/creative-assets/customize-backgrounds)
-* [Clipart Management](https://resources.ezycreate.com/ec-designer/creative-assets/clipart-management)
-* [DIY: Mask Image Generation](https://resources.ezycreate.com/ec-designer/creative-assets/mask-img-generation)
+* [Create Page Layouts](/ec-designer/creative-assets/create-page-layouts/)
+* [Customize & Add Backgrounds](/ec-designer/creative-assets/customize-backgrounds)
+* [Clipart Management](/ec-designer/creative-assets/clipart-management)
+* [DIY: Mask Image Generation](/ec-designer/creative-assets/mask-img-generation)
 
 ### Task 5: Advanced Setup (If required)
 
-* [3D Preview](https://resources.ezycreate.com/ec-designer/advanced-setup/3d-preview)
-* [Add Occasions](https://resources.ezycreate.com/ec-designer/advanced-setup/add-occasions/)
-* [Define Product Categories](https://resources.ezycreate.com/ec-designer/advanced-setup/define-product-categories)
-* [Set Product Attributes](https://resources.ezycreate.com/ec-designer/advanced-setup/set-product-attributes)
+* [3D Preview](/ec-designer/advanced-setup/3d-preview)
+* [Add Occasions](/ec-designer/advanced-setup/add-occasions/)
+* [Define Product Categories](/ec-designer/advanced-setup/define-product-categories)
+* [Set Product Attributes](/ec-designer/advanced-setup/set-product-attributes)
 
 ### **Before You Start: Setup Checklist**
 
@@ -251,7 +256,7 @@ The bleed is the area to be trimmed off.
 
 **Printing components**: Add substrate, lamination, binding, cover, etc. for the product.
  If there is a new substrate or lamination, define it first under:
- **Attributes → Laminations** *[(How to Add Attributes & Attribute Options)](https://resources.ezycreate.com/ec-designer/Advanced%20Setup/Set%20Product%20Attributes)*
+ **Attributes → Laminations** *[(How to Add Attributes & Attribute Options)](/ec-designer/advanced-setup/set-product-attributes)*
  **Options**: Select applicable options as per the selected substrate or lamination.
  Example: If ‘Artpaper’ is selected, choose lamination type such as ‘Matte’ or ‘Gloss’.
 

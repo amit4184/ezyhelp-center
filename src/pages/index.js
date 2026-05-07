@@ -1,86 +1,171 @@
 import React from 'react';
-import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import Translate from '@docusaurus/Translate';
 import styles from './index.module.css';
 
-const FeatureList = [
+const productDesigners = [
   {
-    titleKey: 'homepage.getStarted.title',
-    descriptionKey: 'homepage.getStarted.description',
+    title: 'Photobook Designer',
+    description: 'Choose photobook blanks, create templates, and publish photobook products.',
+    link: '/ec-designer/photobook-designer/overview',
+  },
+  {
+    title: 'Print Designer',
+    description: 'Choose print blanks and create templates for web-to-print products.',
+    link: '/ec-designer/print-designer/choose-a-blank',
+  },
+  {
+    title: 'Calendar Designer',
+    description: 'Choose calendar blanks and create reusable calendar templates.',
+    link: '/ec-designer/calendar-designer/choose-a-blank',
+  },
+  {
+    title: 'Custom Product Designer',
+    description: 'Choose blanks for decor, apparel, DTF, gifts, and other custom products.',
+    link: '/ec-designer/custom-product-designer/choose-a-blank',
+  },
+];
+
+const commonTasks = [
+  {
+    title: 'Create your first product',
+    link: '/ec-designer/product-setup/create-a-product',
+  },
+  {
+    title: 'Set up a photobook',
+    link: '/ec-designer/photobook-designer/overview',
+  },
+  {
+    title: 'Choose a calendar blank',
+    link: '/ec-designer/calendar-designer/choose-a-blank',
+  },
+  {
+    title: 'Create a template',
+    link: '/ec-designer/photobook-designer/photobook-designer-template-creator',
+  },
+  {
+    title: 'Connect your online store',
+    link: '/ec-designer/publish-update-connect/connect-your-online-store',
+  },
+  {
+    title: 'Publish a product',
+    link: '/ec-designer/publish-update-connect/publish-download-product',
+  },
+];
+
+const topics = [
+  {
+    title: 'Start Here',
+    description: 'Learn the basics before creating your first product.',
     link: '/ec-designer/get-started/overview',
   },
   {
-    titleKey: 'homepage.photobookDesigner.title',
-    descriptionKey: 'homepage.photobookDesigner.description',
-    link: '/ec-designer/photobook-designer/overview/',
+    title: 'Product Designers',
+    description: 'Browse the four product designers and the use cases each one supports.',
+    link: '/ec-designer/photobook-designer/overview',
   },
   {
-    titleKey: 'homepage.printDesigner.title',
-    descriptionKey: 'homepage.printDesigner.description',
-    link: '/photobook-designer',
+    title: 'Product Workflows',
+    description: 'Create, publish, and update products.',
+    link: '/ec-designer/product-setup/create-a-product',
   },
   {
-    titleKey: 'homepage.calendarDesigner.title',
-    descriptionKey: 'homepage.calendarDesigner.description',
-    link: '/ec-designer/calendar-designer/set-up-a-calendar-product-blank',
+    title: 'Templates & Assets',
+    description: 'Manage layouts, backgrounds, clipart, and masks.',
+    link: '/ec-designer/creative-assets/create-page-layouts',
   },
   {
-    titleKey: 'homepage.customProductDesigner.title',
-    descriptionKey: 'homepage.customProductDesigner.description',
-    link: '/ec-designer/custom-product-designer/set-up-a-decor-product-blank',
+    title: 'Product Configuration',
+    description: 'Set attributes, categories, occasions, 3D previews, and UI options.',
+    link: '/ec-designer/advanced-setup/set-product-attributes',
   },
   {
-    titleKey: 'homepage.dtfProductDesigner.title',
-    descriptionKey: 'homepage.dtfProductDesigner.description',
-    link: '/ec-designer/DTF-product-designer/set-up-a-tshirt-product-blank',
+    title: 'Publishing & Store Connections',
+    description: 'Connect stores and use WordPress or Shopify.',
+    link: '/ec-designer/publish-update-connect/connect-your-online-store',
+  },
+  {
+    title: 'Developer Access',
+    description: 'Request API, SDK, or custom integration access.',
+    link: 'https://www.ezycreate.com/developers/',
   },
 ];
-function Feature({titleKey, descriptionKey, link}) {
+
+function GuideLink({title, link}) {
   return (
-    <div className={styles.featureCard}>
-      <div className={styles.featureContent}>
-        <h3 className={styles.featureTitle}>
-          <Translate id={titleKey} />
-        </h3>
-        <p className={styles.featureDescription}>
-          <Translate id={descriptionKey} />
-        </p>
-        <Link
-          className={styles.featureLink}
-          to={link}>
-          <Translate id="homepage.learnMore" />
-        </Link>
-      </div>
-    </div>
+    <a className={styles.guideLink} href={link}>
+      <span>{title}</span>
+    </a>
   );
 }
+
+function TopicCard({title, description, link}) {
+  return (
+    <a className={styles.topicCard} href={link}>
+      <h3>{title}</h3>
+      <p>{description}</p>
+    </a>
+  );
+}
+
 export default function Home() {
-  const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title="EC Designer Resources"
-      description="Tools and Docs to Power Your Integration">
+      title="Help Center"
+      description="Guides for creating products, building templates, connecting stores, and getting support.">
       <header className={styles.heroBanner}>
         <div className="container">
-          <h1 className={styles.heroTitle}>
-            <Translate id="homepage.title">EC Designer Resources</Translate>
-          </h1>
+          <p className={styles.eyebrow}>Ezycreate Resources</p>
+          <h1 className={styles.heroTitle}>Help Center</h1>
           <p className={styles.heroSubtitle}>
-            <Translate id="homepage.subtitle">
-              Welcome to the EC Designer – a powerful tool within EzyDesigner SaaS that empowers businesses to
-              create, customize, and sell personalized products effortlessly.
-            </Translate>
+            Find guides for Photobook Designer, Print Designer, Calendar Designer,
+            Custom Product Designer, templates, store connections,
+            publishing products, and getting support.
           </p>
+          <div className={styles.supportPanel}>
+            <div>
+              <strong>Need help?</strong>
+              <span>Email support or submit a request and we will help you find the right path.</span>
+            </div>
+            <div className={styles.supportActions}>
+              <a href="mailto:support@ezycreate.com">support@ezycreate.com</a>
+              <a href="https://www.ezycreate.com/contact/">Submit a request</a>
+            </div>
+          </div>
         </div>
       </header>
       <main>
-        <section className={styles.features}>
+        <section className={styles.section}>
           <div className="container">
-            <div className={styles.featuresGrid}>
-              {FeatureList.map((props, idx) => (
-                <Feature key={idx} {...props} />
+            <div className={styles.sectionHeading}>
+              <h2>Product suite</h2>
+            </div>
+            <div className={styles.productGrid}>
+              {productDesigners.map((topic) => (
+                <TopicCard key={topic.title} {...topic} />
+              ))}
+            </div>
+          </div>
+        </section>
+        <section className={styles.section}>
+          <div className="container">
+            <div className={styles.sectionHeading}>
+              <h2>Common tasks</h2>
+            </div>
+            <div className={styles.guidesList}>
+              {commonTasks.map((guide) => (
+                <GuideLink key={guide.title} {...guide} />
+              ))}
+            </div>
+          </div>
+        </section>
+        <section className={`${styles.section} ${styles.mutedSection}`}>
+          <div className="container">
+            <div className={styles.sectionHeading}>
+              <h2>Browse by topic</h2>
+            </div>
+            <div className={styles.topicsGrid}>
+              {topics.map((topic) => (
+                <TopicCard key={topic.title} {...topic} />
               ))}
             </div>
           </div>
@@ -89,4 +174,3 @@ export default function Home() {
     </Layout>
   );
 }
-

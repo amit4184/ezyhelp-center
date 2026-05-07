@@ -1,31 +1,36 @@
 ---
 title: Set Up a Print Product Blank
 ---
+
+:::warning Advanced admin setup
+Most users should choose an existing blank instead of creating one. Use this page only when no existing print blank matches the product you need, or when support asks you to create or edit a blank.
+:::
+
 ## **How to Create a Print Product**
 
 ### Tutorial Task Flow
 
 "This tutorial is organized into sequential tasks, and each task must be completed before proceeding to the next."
 
-### Task 1: [Set Up a Print Product Blank](https://resources.ezycreate.com/ec-designer/print-designer/set-up-a-print-product-blank/) (15 Min)
+### Task 1: [Set Up a Print Product Blank](/ec-designer/print-designer/set-up-a-print-product-blank/) (15 Min)
 
-### Task 2: [Print Designer Template Creator ](https://resources.ezycreate.com/ec-designer/print-designer/print-designer-template-creator/)(10 Min)
+### Task 2: [Print Designer Template Creator ](/ec-designer/print-designer/print-designer-template-creator/)(10 Min)
 
-### Task 3: [DIY Mask Image Generation](https://resources.ezycreate.com/ec-designer/creative-assets/mask-img-generation)(Approx. 5 Min)
+### Task 3: [DIY Mask Image Generation](/ec-designer/creative-assets/mask-img-generation)(Approx. 5 Min)
 
 ### Task 4: Creative Assets (If required)
 
-* [Create Page Layouts](https://resources.ezycreate.com/ec-designer/creative-assets/create-page-layouts)
-* [Customize & Add Backgrounds](https://resources.ezycreate.com/ec-designer/creative-assets/customize-backgrounds)
-* [Clipart Management](https://resources.ezycreate.com/ec-designer/creative-assets/clipart-management)
-* [DIY: Mask Image Generation](https://resources.ezycreate.com/ec-designer/creative-assets/mask-img-generation)
+* [Create Page Layouts](/ec-designer/creative-assets/create-page-layouts)
+* [Customize & Add Backgrounds](/ec-designer/creative-assets/customize-backgrounds)
+* [Clipart Management](/ec-designer/creative-assets/clipart-management)
+* [DIY: Mask Image Generation](/ec-designer/creative-assets/mask-img-generation)
 
 ### Task 5: Advanced Setup (If required)
 
-* [3D Preview](https://resources.ezycreate.com/ec-designer/advanced-setup/3d-preview)
-* [Add Occasions](https://resources.ezycreate.com/ec-designer/advanced-setup/add-occasions)
-* [Define Product Categories](https://resources.ezycreate.com/ec-designer/advanced-setup/define-product-categories)
-* [Set Product Attributes](https://resources.ezycreate.com/ec-designer/advanced-setup/set-product-attributes)
+* [3D Preview](/ec-designer/advanced-setup/3d-preview)
+* [Add Occasions](/ec-designer/advanced-setup/add-occasions)
+* [Define Product Categories](/ec-designer/advanced-setup/define-product-categories)
+* [Set Product Attributes](/ec-designer/advanced-setup/set-product-attributes)
 
   [](https://admin.ezycreate.com/)[](mailto:feedback@ezycreate.com)
 

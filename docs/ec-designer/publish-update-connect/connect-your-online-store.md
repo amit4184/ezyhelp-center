@@ -1,177 +1,108 @@
 ---
 title: Connect Your Online Store
 ---
-**Section**
 
-1. Glossary
-2. How to publish Single Template Groups to the Store
-3. How to publish Selective Template(s) within a Template Group to Store
-4. How to Publish Multiple Template Groups to the Store(s)
-5. How to add a Template to a Store Product
+# Connect Your Online Store
 
-## **Glossary**
+Connect a store when you want products, templates, or designer experiences to appear in an external storefront.
 
-* **Template**
-   It is a set of ready design consisting of photo holders, text field, cliparts, backgrounds etc. to facilitate users to use ready-made designs for designing purposes.
-* **Template Group**
-   Group of templates displayed on dashboard.
-* **Store**
-   Once a product is published to a store, it will appear in that particular store.
-   A website store is where businesses or individuals can sell products or services to customers over the internet.
-* **Layouts**
-   It is a set of photo holders to be applied on the designer to fasten the process of designing.
+Store connection is usually needed before publishing products to WordPress, Shopify, or another supported commerce workflow.
 
-# **2. How to Publish Single Template Groups to the Store**
+## Before You Start
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS1.png)
+Make sure:
 
-1. Open the website link: Admin page
-   Enter valid login details and click on **Submit** button.
+- You have access to EzyAdmin.
+- You have permission to manage stores or integrations.
+- The store or website is already prepared.
+- The required plugin, app, or integration is installed when needed.
+- Products or templates are ready to publish.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS2.png)
+For API, SDK, Shopify, or custom integration access, use the developer request page:
 
-3. From the dashboard, click on:
-   **Creative Assets > Templates**
-   Click on **“Ezycreate templates”**
-   It will display the list of templates.
+[Request API / SDK Access](https://www.ezycreate.com/developers/)
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS3.png)
+## Store Connection Options
 
-5. Click on the **“Add”** button of a single **Template Group** that you want to publish to the store.
+The available connection options depend on your account and store setup.
 
-**Note:**
- A Template Group is a way of organizing and categorizing templates to facilitate easier management and access, especially when dealing with a large number of templates.
+Common options include:
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS4.png)
+- WordPress plugin setup.
+- Shopify app or Shopify integration access.
+- API or SDK integration.
+- Custom storefront or partner integration.
 
-1. Once clicked on the **“Add”** button, a pop-up will display all the listed stores.
+Related guides:
 
-**Note:**
- Each store refers to a website (or storefront) where your templates can be used.
- Select one or more stores from the list to publish the templates.
+- [WordPress Plugin Setup](/ec-designer/plugins-integrations/wordpress-plugin-setup)
+- [Shopify App](/ec-designer/plugins-integrations/shopify-app)
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS5.png)
+## What Can Be Published To A Store
 
-* Select the stores and click on the **“Add”** button.
+Depending on the workflow, you may publish or assign:
 
-**Note:**
- “Publish” will make the templates available on the selected website store configuration page, from where the configurator can assign these templates to products.
- These will then be displayed under the template selection page for that product.
+- Products.
+- Template groups.
+- Individual templates.
+- Product variants.
+- Designer templates attached to store products.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS6.png)
+Products and templates are different publishing objects. A product is the sellable item. A template is a design option that may be used by a product.
 
-✅ Once the Template Group is added to store(s), you will get a message:
- **“Added successfully to store”**
+## Add Templates To A Store
 
-# **3. How to Publish Selective Template(s) within a Template Group to the Store**
+Use this workflow when a store needs access to templates before they can be assigned to products.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS1.png)
+1. Log in to EzyAdmin.
+2. Open **Creative Assets > Templates**.
+3. Select the template group or individual templates.
+4. Click **Add** or **Add to Store**.
+5. Select the store or stores.
+6. Confirm the action.
 
-1. Open the website link: Admin
-   [
-   ](https://admin.ezycreate.com/) Enter valid login details and click on **Submit** button.
+After the templates are added, they become available for store configuration or product assignment.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS7.png)
+## Add A Template To A Store Product
 
-3. From the dashboard, click on:
-   **Creative Assets > Templates**
-   Click on **“Ezycreate templates”**
-   It will display the list of templates.
+Use this workflow when a connected store product needs access to one or more templates.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS8.png)
+1. Open the connected store dashboard.
+2. Open the Ezycreate plugin, app, or integration area.
+3. Find the product.
+4. Select the template or template group.
+5. Add the template to the product.
+6. Publish or update the product page.
 
-5. Select a Template Group whose templates you want to publish to the store.
-   Click on the Template Group to open and view the Templates within that group.
+Only published templates are normally available for store assignment.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS9.png)
+## Publish A Product To A Store
 
-* Select the individual Template(s) by clicking on the checkboxes beside them.
+Use this workflow after a product has been created and saved.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS4.png)
+1. Open **Products > My Products**.
+2. Find the product.
+3. Review product details, variants, SKUs, prices, and mockups.
+4. Click **Publish**.
+5. Select the connected store or destination if prompted.
+6. Confirm the publish action.
+7. Check the store to confirm the product appears correctly.
 
-* Once selected, click on the **“Add to Store”** button.
+For the full publishing guide, see [Publish / Download a Product](/ec-designer/publish-update-connect/publish-download-product).
 
-1. A pop-up will display the list of store(s).
+## Troubleshooting
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS5.png)
+If a product or template does not appear in the store, check:
 
-* Select the desired store(s) and click on the **“Add”** button.
+- The store connection is active.
+- The plugin, app, or integration is installed.
+- The product has been saved.
+- The product has been published to the correct store.
+- The template has been published.
+- The template has been added to the store when required.
+- The store page or product list has been refreshed.
+- You have the required store permissions.
 
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS6.png)
+## Need Help?
 
-✅ Once the Template is added to store(s), you will get a message:
- **“Added successfully to store”**
-
-# **4. How to Publish Multiple Template Groups to the Store**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS1.png)
-
-1. Open the website link: Admin page
-   Enter valid login details and click on **Submit** button.
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS2.png)
-
-3. From the dashboard, click on:
-   **Creative Assets > Templates**
-   Click on **“Ezycreate templates”**
-   It will display the list of templates.
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS10.png)
-
-5. Select the Template Groups that you want to publish to the store by clicking on the checkboxes.
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS4.png)
-
-* Click on the **“Add”** button.
-
-1. A pop-up will display the list of store(s).
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS5.png)
-
-* Select the desired store(s) and click on the **“Add”** button.
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTPTS6.png)
-
-✅ Once the Template Groups are added to store(s), you will get a message:
- **“Added successfully to store”**
-
-# **5. How to Add a Template to a Store Product**
-
-**Pre-requisites:**
- The EzyCreate plugin module needs to be installed.
-
-* Log in to the website and ensure you have access to the EzyCreate dashboard.
-
-**Note:**
- If you cannot access the link, contact your site administrator to request dashboard permissions.
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCYOSTO1.png)
-
-* It will display the list of published templates.
-   (Only published templates are shown, not added to the website yet.)
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCYOSTO2.png)
-
-1. Enter Product ID to filter a specific product template and click on the **“Apply filter”** button.
-
-   ![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCYOSTO3.png)
-2. All templates of the filtered product will be displayed:
-
-* To select all templates, click the **“Select All”** checkbox and then click **“Add bulk”**
-* To select a specific template, check the box beside it and click **“Add”**
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCYOSTO4.png)
-
-1. Once a template is added, it will appear on the theme selection page for that product.
-
-Open the template selection page, to view the templates[](https://www.photojaanic.com/templates?size=120073)
-
-* Click on **“Publish”** on this page to make it live for customers.
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/HTCYOSTO5.png)
-
-* Once published, the template will be visible to users on their respective theme selection page.
-
-## **Need Help?**
-
-If you're stuck, don’t worry — just email us at [support@ezycreate.com](support@ezycreate.com)
+If you are unable to connect a store or publish to a store, contact [support@ezycreate.com](mailto:support@ezycreate.com).

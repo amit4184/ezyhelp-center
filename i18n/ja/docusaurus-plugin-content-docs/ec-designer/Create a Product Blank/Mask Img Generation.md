@@ -1,3 +1,0 @@
----
-title: Mask Img Generation
----

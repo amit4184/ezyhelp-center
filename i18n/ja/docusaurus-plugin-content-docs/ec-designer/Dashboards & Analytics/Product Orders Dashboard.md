@@ -1,3 +1,0 @@
----
-title: Product Orders Dashboard
----

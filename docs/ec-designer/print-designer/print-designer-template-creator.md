@@ -1,239 +1,83 @@
 ---
-title: Print Designer
+title: Create a Print Template
+sidebar_label: Create a Print Template
 ---
-**How to Create a Print Product**
 
-[](https://admin.ezycreate.com/)📩 Feedback Email: [support@ezycreate.com](mailto:support@ezycreate.com)
+# Create a Print Template
 
-## **Glossary**
+Create a print template when you want customers to start from a prepared design for a print product.
 
-* **Product Blank**: A basic product setup used to define how a product works in the design and order system, before adding visuals or final templates.
-* **Product Code**: A unique code required for every product definition.
-* **SKU ID**: A unique ID assigned to each product or product variant in the product fulfillment process.
-* **Safe Area**: An outline marking on the product designer indicating the area that may get cropped/cut during fulfillment.
-* **Bleed Area**: A portion of a design that extends beyond the final trim size to prevent white edges.
-* **Trim Area**: The space around the product where excess material is cut away.
-* **Substrate / Attributes**: The paper or material used for a product (e.g., Artpaper, Silky, Lustre).
-* **Lamination**: A surface layer added to enhance durability or visual appeal.
-* **Image Size**: Size of the image used in the designer.
-* **Photo Width**: The size of the photo set to fill the designer area.
-* **Binding**: The process to attach pages and create a book structure.
-* **Display Mask Image**: An overlay mask displayed in the designer.
-* **Clippath Mask Image**: The mask area used for designing.
-* **Offset Value**: Used to set mask position in the designer.
-* **Category / Sub Category**: Used to organize products under specific sections.
-* **App Name**: Type of designer used (e.g., prints designer, photobook designer).
-* **Printable Surfaces**: Designer surface where designing is done.
-* **Output Type**: Output file format generated post-order (JPEG or PDF).
-* **Min Pages / Max Pages**: Minimum and maximum number of pages a product can have.
-
-## **Steps**
+Print templates are useful for posters, cards, single-page photo products, invitations, certificates, and other web-to-print products.
 
-### **Step 1: Login**
-
-![](/img/1.png)
+## Before You Start
 
-* Open: EC admin
-* Enter login details and submit.
+Make sure you have:
 
-### **Step 2: Navigate to "My Blanks"**
+- Chosen the correct print blank.
+- Prepared the template name.
+- Prepared any tags, occasions, or language settings.
+- Prepared JPG images for sample photos or backgrounds.
+- Prepared PNG files for transparent clipart, if needed.
+- Confirmed the product size and orientation.
 
-![](/img/2.png)
+Do not upload CMYK images. Use RGB JPG files for photos and backgrounds to avoid unexpected color conversion issues.
 
-* Click on **My Blanks** to see defined product blanks.
+## Create A New Template
 
-### **Step 3: Create a New Product Blank**
+1. Log in to EzyAdmin.
+2. Open **Creative Assets > Templates**.
+3. Click **Create new group**.
+4. Enter the template details.
+5. Select the print blank or product the template belongs to.
+6. Add occasions, tags, or language settings if required.
+7. Click **Create**.
 
-![](/img/3.png)
+The Template Creator opens in a new tab.
 
-* Click on **Add**.
+## Design The Template
 
-  ![](/img/4.png)
-* **Product Code**: Enter unique code.
-* **SKU ID**: Same as Product Code or enter different ID.
-* **Product Type**: Choose from the dropdown.
-* **Category / Subcategory**: Select as required.
-* **Product Title**: Enter name.
-* **Product Description**: Max 200 characters, internal use.
-* **Thumbnail**: Upload JPG image.
-* **Supplier**: Select supplier.
-* **Orientation**: Portrait, Landscape, or Square.
-* **Size**: e.g., 4x6, 5x7.
-* **Preview Type**:
+Inside Template Creator, add the objects customers should be able to personalize.
 
-  * Photobooks: 3D
-  * Mini book: 2D
-  * Calendar: 2D
-  * Canvas prints: 3D
-  * Mounted prints: 3D
-  * Frames: 3D
-  * Mug: 3D
-  * Prints: Image
-* **Min / Max Pages**: As per product specs.
-* Click **Next**.
+Common print template objects include:
 
-### **Step 4: Set Output Type & Printable Surface**
+- **Photo holders** for customer images.
+- **Text fields** for names, dates, messages, or captions.
+- **Backgrounds** for fixed design artwork.
+- **Clipart** for reusable transparent design elements.
 
-![](/img/6.png)
+Keep important content inside the safe area. Use bleed and trim guidance from the selected blank when preparing artwork.
 
-* Output Type: JPEG or PDF
-* Click Add Printable Surfaces
+## Preview And Save
 
-  ![](/img/ppb1.png)
-* Enter all specs in inches:
+Before publishing, check:
 
-  * Surface Type: Choose from dropdown
-  * Image Size: Printable output image size
-  * Photo Width / Height
-  * Bleed Area
-  * Safe Area
-  * Trim Area (enter corner radius if rounded corners)
-* Click Add.
+- The correct blank or product is selected.
+- Photo holders are correctly positioned.
+- Text fields are editable where needed.
+- Backgrounds and clipart render correctly.
+- Important content stays inside the safe area.
+- The design works in preview.
 
-### Step 5: Add **Printing Components**
+Click **Save** before closing the Template Creator.
 
-![](/img/8.png)
+## Publish The Template
 
-![](/img/ppb2.png)
+Publishing makes the template available for product creation or customer selection.
 
-* Define Substrate, Lamination, Binding, Cover etc.
-* If needed, add new attributes under Admin > Attributes > Laminations
-* Select and set corresponding options for lamination/substrate.
+1. Return to the Templates dashboard.
+2. Open the template group.
+3. Use the template options menu.
+4. Click **Publish**.
 
-### **Step 6: Designer Specs**
+If the template should no longer be available, use **Unpublish**.
 
-![](/img/9.png)
+## What To Do Next
 
-![](/img/10.png)
+After creating the print template:
 
-* All specs in inches.
-* App Name: Select ezyprints product.
-* Default Template: Optional customized template.
-* Click Add Designer Specs
-* Surface Type / Name: Select and name
-* Display Mask Image: PNG format only
-* Clippath Mask Image: PNG format only
-* Display Mask Dimensions: Width and Height in inches
-* Orientation: Select accordingly
-* Mask Offsets: Top, Bottom, Left, Right (in inches)
-* Important: Add both orientations (Portrait/Landscape) for print products
-* In case of square orientation only square mask to be updated.
-* ![](/img/ppb3.png)
-* Click Add, then Next
+1. [Create a Product](/ec-designer/product-setup/create-a-product).
+2. [Publish / Download a Product](/ec-designer/publish-update-connect/publish-download-product).
 
-### **Step 7: Pricing**
+## Need Help?
 
-#### **Option 1: Single Quantity Pricing**
-
-![](/img/13.png)
-
-* Price Type: Single Qty
-* Cost Price / Selling Price
-* Click Add Price, then Save
-
-#### **Option 2: Volume Pricing**
-
-![](/img/14.png)
-
-* Min Quantity
-* Cost / Selling Price
-* Combine Set (if required)
-* Click Add Price, then Save
-
-#### **Option 3: Attribute Level Pricing**
-
-![](/img/15.png)
-
-* Set pricing for each attribute (e.g., substrate)
-* Click Add Price, then Save
-
-Note:
-
-* No attribute: Use Single Qty
-* Bulk orders: Use Volume Pricing
-* Attribute-specific rates: Use Attribute Pricing
-
-### **Step 8: View Created Product**
-
-![](/img/ppb5.png)
-
-* Go to Product Wizard List
-* Click View in Designer
-
-### **Step 9: Upload & Edit Photos**
-
-* Click Add Photo
-
-  ![](/img/ppb6.png)
-* Upload via Upload Photos
-
-  ![](/img/ppb7.png)
-* Select files or drag-and-drop
-
-  ![](/img/20.png)
-* Click Upload
-
-  ![](/img/21.png)
-* Select uploaded photo to open in designer
-
-  ![](/img/ppb8.png)
-
-Photo preview will be displayed, now click on the photo to edit
-
-![](https://resources.ezycreate.com/img/ppb9.png)
-
-The photo edit menu will be displayed. 
-
-Click on the crop button. Use crop button to crop a photo, you can crop a portion and remove unnecessary parts of the photo.
-
-![](/img/ppb10.png)
-
-![](https://ezy-resources.s3.ap-south-1.amazonaws.com/en/prtdsgppb52.png)
-
-Using the crop slider and using the photo corner crop handles adjust the image crop.
-
-Click on “Save” button once done.
-
-
-
-![](/img/ppb11.png)
-
-* Increase the photo quantity if required
-* Once the editing is done click on the “Test Order” button.
-
-### **Step 10: Confirm Test Order**
-
-![](/img/25.png)
-
-* Message: “Order placed successfully”
-* Navigate to Order Tab
-* Click View to see order details
-
-  ![](/img/ppb12.png)
-* Wait for status to show Rendered
-
-  ![](/img/ppb13.png)
-* Orders can be downloaded using the “Download all” button or you can individually also download single images.
-
-  ![](/img/ppb14.png)
-* Note : In case of multiple images, users can either download a single image or click on the “Download All” button to download all the images at once.
-
-### **Step 11: Download Test Output**
-
-* Use Download All for ZIP or download images individually
-* Select path and click Save
-
-  ![](/img/ppb15.png)
-
-### **Step 12: Publish the Product**
-
-* Go to Product Blank Dashboard
-
-  ![](/img/31.png)
-* Click Product Settings
-* Click Publish
-
-  ![](/img/32.png)
-* Status will update to Publish
-
-Once Published, the Product Blank Specs Cannot Be Changed.
+If you are unsure how to structure a print template, contact [support@ezycreate.com](mailto:support@ezycreate.com).

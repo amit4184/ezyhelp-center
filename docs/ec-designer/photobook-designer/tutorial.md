@@ -1,96 +1,53 @@
 ---
-title: Photobook Tutorial - Your Step-by-Step Guide
-sidebar_label: Tutorial
+title: Photobook Product Setup Guide
+sidebar_label: Product Setup Guide
 ---
 
-<div style={{background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', padding: '4rem 2rem', borderRadius: '12px', textAlign: 'center', marginBottom: '3rem', color: 'white'}}>
+# Photobook Product Setup Guide
 
-# Everything You Need to Know Before Creating Your Photobook
+Use this guide when you want to create a photobook product from blank selection through publishing.
 
-### Design Without Limits
+This page is the recommended order for a first-time setup. Some products may need extra configuration, but most photobook products should follow this sequence.
 
-</div>
+## 1. Choose A Photobook Blank
 
-## Photobook Tutorial: Your Step-by-Step Guide to Creating 
+Start by choosing the blank that matches the product you want to sell. Most users should use an existing blank instead of creating one from scratch.
 
-<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', marginTop: '3rem'}}>
+[Choose a Photobook Blank](/ec-designer/photobook-designer/choose-a-blank)
 
-<div style={{background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', padding: '2rem', borderRadius: '12px'}}>
+## 2. Create The Photobook Template
 
-### Overview
+Create the reusable design template customers will personalize. This is where you prepare the editable photo areas, text areas, page designs, and other photobook template elements.
 
-Learn how each feature works and the results they provide.
+[Create a Photobook Template](/ec-designer/photobook-designer/photobook-designer-template-creator)
 
-[Learn More →](/ec-designer/photobook-designer/set-up-a-photobook-product-blank)
+## 3. Create Page Layouts
 
-</div>
+Create reusable page layouts when customers need layout choices inside the designer, such as single-photo pages, collage pages, or mixed photo and text pages.
 
-<div style={{background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', padding: '2rem', borderRadius: '12px'}}>
+[Create Page Layouts](/ec-designer/creative-assets/create-page-layouts)
 
-### Create Blank
+## 4. Create The Product
 
-Define your basic product: size, cover, materials, and more.
+Create the product that customers will see and order. Connect the product blank, template, product images, product details, pricing, variants, and other storefront settings.
 
-[Learn More →](/ec-designer/photobook-designer/set-up-a-photobook-product-blank)
+[Create a Product](/ec-designer/product-setup/create-a-product)
 
-</div>
+## 5. Publish Or Download The Product
 
-<div style={{background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', padding: '2rem', borderRadius: '12px'}}>
+Publish the product to your connected store or download the product output for the required workflow.
 
-### Create Template
+[Publish / Download a Product](/ec-designer/publish-update-connect/publish-download-product)
 
-Build reusable layouts with text, grids, and backgrounds.
+## Optional Setup
 
-[Learn More →](/ec-designer/creative-assets/create-page-layouts)
+Use these guides only when the product requires them:
 
-</div>
-
-<div style={{background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', padding: '2rem', borderRadius: '12px'}}>
-
-### Create Product
-
-Combine blanks and templates, personalize with photos.
-
-- [Customize Product](/ec-designer/product-setup/create-a-product)
-- [Ready Product Flow](/ec-designer/product-setup/ready-product-flow)
-- [Merch Product Flow](/ec-designer/product-setup/custom-product-flow)
-
-</div>
-
-<div style={{background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', padding: '2rem', borderRadius: '12px'}}>
-
-### Creative Assets
-
-Build and manage design elements to enrich your customers' creations.
-
-- [Create Page Layouts](/ec-designer/creative-assets/create-page-layouts)
-- [Customize & Add Backgrounds](/ec-designer/creative-assets/customize-backgrounds)
+- [Set Up a Photobook Product Blank](/ec-designer/photobook-designer/set-up-a-photobook-product-blank)
+- [Customize Backgrounds](/ec-designer/creative-assets/customize-backgrounds)
 - [Clipart Management](/ec-designer/creative-assets/clipart-management)
 - [Mask Image Generation](/ec-designer/creative-assets/mask-img-generation)
-
-</div>
-
-<div style={{background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', padding: '2rem', borderRadius: '12px'}}>
-
-### Advanced Setup
-
-Configure products and quick tools to streamline your setup.
-
-- [3D Preview](/ec-designer/advanced-setup/3d-preview)
-- [How to Add Occasions](/ec-designer/advanced-setup/add-occasions)
-- [Define Product Categories](/ec-designer/advanced-setup/define-product-categories)
 - [Set Product Attributes](/ec-designer/advanced-setup/set-product-attributes)
-
-</div>
-
-<div style={{background: 'linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%)', padding: '2rem', borderRadius: '12px'}}>
-
-### Download & Publish Orders
-
-Publish your finished photobooks directly to your store.
-
-[Learn More →](https://www.ezycreate.com/contact/)
-
-</div>
-
-</div>
+- [Define Product Categories](/ec-designer/advanced-setup/define-product-categories)
+- [Add Occasions](/ec-designer/advanced-setup/add-occasions)
+- [3D Preview](/ec-designer/advanced-setup/3d-preview)
