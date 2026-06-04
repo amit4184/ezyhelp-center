@@ -154,8 +154,9 @@ p {
   line-height: 1;
 }
 
-/* v2 text wordmark — replaces the legacy logo image, matching the main site. */
-.navbar__brand img {
+/* v2 text wordmark — replaces the legacy logo image, matching the main site.
+   Hide the whole logo wrapper (its 8px margin would space the two words). */
+.navbar__brand .navbar__logo {
   display: none;
 }
 
