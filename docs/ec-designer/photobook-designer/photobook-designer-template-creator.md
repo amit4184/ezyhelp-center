@@ -7,7 +7,7 @@ title: Photobook Designer
 
 **Introduction:**
 
-EzyDesigner template creator allows users to create custom templates that can be used with the Ezydesigner. These templates typically include pre-designed layouts, fonts, and colors that users can customize with their own text, images, and other design elements. 
+EzyDesigner template creator allows users to create custom templates that can be used with the Ezydesigner. These templates typically include pre-designed layouts, fonts, and colors that users can customize with their own text, images, and other design elements..
 
 This makes it easy for users to create professional-looking personalized gifts without having any design experience.
 
